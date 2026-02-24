@@ -1,0 +1,131 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fdf5e4;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+.titulo-con-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0056b3;
+    text-align: center;
+    border-bottom: 2px solid #eeeeee;
+    padding-bottom: 15px;
+    font-size: 1.8em;
+    margin-top: 0;
+}
+
+.logo-h1 {
+    height: 60px;
+    margin-right: 15px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+h4 {
+    margin-bottom: 10px;
+    color: #333;
+    font-size: 0.9em;
+}
+
+#monto {
+    width: 100%;
+    padding: 15px; 
+    border: 2px solid #ccc;
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    font-size: 22px; 
+    text-align: right;
+    font-weight: bold;
+    color: #000000;
+    outline: none;
+}
+
+#monto:focus {
+    border-color: #0056b3;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-prestamo {
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #ced4da;
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btn-prestamo.active {
+    background-color: #0056b3; 
+    color: white;
+    border-color: #004085;
+}
+
+#tablaResultados table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#tablaResultados th {
+    background-color: #0056b3;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+#tablaResultados td {
+    border: 1px solid #e0e0e0;
+    padding: 10px;
+    background-color: #ffffff;
+    text-align: right;
+    font-size: 15px;
+}
+
+#tablaResultados td:first-child {
+    text-align: center;
+    font-weight: bold;
+}
+
+.monto-final {
+    font-weight: bold;
+    color: #28a745; 
+    background-color: #f0fff4 !important;
+}
+
+p {
+    color: #721c24; 
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 6px;
+}

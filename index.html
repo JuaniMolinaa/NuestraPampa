@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Pampa - Calculador de cuotas</title>
+    <link rel="stylesheet" href="estilos.css"> 
+    <link rel="icon" href="logo Nuestra Pampa.png" type="image/png">
+</head>
+<body>
+    <div class="container">
+        <h1 class="titulo-con-logo">
+            <img src="logo Nuestra Pampa.png" alt="Logo Nuestra Pampa" class="logo-h1">
+            NUESTRA PAMPA S.A.
+        </h1>
+
+        <div class="input-group">
+            <h4>CRÉDITO:</h4>
+            <input type="text" id="monto" placeholder="Ingrese el monto" oninput="calcular()">
+        </div>
+
+        <div class="input-group">
+            <h4>MODELO DEL VEHICULO:</h4>
+            <div id="tipoPrestamoContainer" class="button-group">
+                <button type="button" 
+                        id="btnAntiguo"
+                        class="btn-prestamo active"
+                        onclick="seleccionarTasa(this, 7)">
+                    HASTA 2015 (incluído)
+                </button>
+                
+                <button type="button" 
+                        id="btnNuevo"
+                        class="btn-prestamo"
+                        onclick="seleccionarTasa(this, 6)">
+                    DESDE 2016
+                </button>
+            </div>
+        </div>
+
+        <div id="tablaResultados"></div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+        function seleccionarTasa(elemento, tasa) {
+            const botones = document.querySelectorAll('.btn-prestamo');
+            botones.forEach(btn => btn.classList.remove('active'));
+            elemento.classList.add('active');
+            
+            document.getElementById('tipoPrestamoContainer').dataset.tasaActiva = tasa;
+            calcular();
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+             document.getElementById('tipoPrestamoContainer').dataset.tasaActiva = 7;
+             calcular();
+        });
+    </script>
+</body>
+</html>
